@@ -20,7 +20,35 @@
     <label for="email">Email:</label>
     <input type="email" id="email" name="email" placeholder="Enter your email" required>
     <br><br>
+	  <!--Password-->
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password" placeholder="Enter your password" required>
+    <br><br>
 
+    <!--Gender-->
+    <label for="gender">Gender:</label>
+    <input type="radio" id="male" value="male" required> Male
+    <input type="radio" id="female" value="female" required> Female
+    <input type="radio" id="other" value="other" required> Other
+    <br><br>
+
+    <!--Course Selection-->
+    <label>Course:</label>
+    <select name="course" required>
+        <option value="">--Select Course--</option>
+        <option value="btech">B.Tech</option>
+        <option value="bca">B.CA</option>
+        <option value="mba">MBA</option>
+        <option value="mca">MCA</option>
+    </select>
+    <br><br>
+
+    <!--Phone Number-->
+    <label for="phone">Phone Number:</label>
+    <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+    <br><br>
+
+    
   
 
 
