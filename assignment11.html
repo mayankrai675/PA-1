@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assignment 11 - Accessibility</title>
+</head>
+<body>
+  <a href="#main">Skip to main content</a><br>
+  <a href="#help">Home Help</a>
+
+  <main id="main">
+    <h1>Accessible Page</h1>
+    <form role="search" aria-label="Site search">
+      <label for="site-search">Search:</label>
+      <input type="search" id="site-search" name="q">
+      <button type="reset" aria-label="Clear search">X</button>
+    </form>
+    <img src="college-logo.png" alt="College logo" width="150" height="50">
+    <p id="help"></p>
+  </main>
+</body>
+</html>
