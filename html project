@@ -1,0 +1,298 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>beginner - Student E-Commerce</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f8f7ff;
+    color: #222;
+}
+
+/* Header */
+header {
+    background-color: #4c1d95;
+    color: white;
+    padding: 18px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header small {
+    color: #ddd6fe;
+}
+
+/* Welcome Banner */
+.hero {
+    background-color: #ede9fe;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.hero h2 {
+    color: #4c1d95;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    color: #475569;
+    margin-bottom: 14px;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 9px 15px;
+    margin: 4px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.blue {
+    background-color: #2563eb;
+    color: white;
+}
+
+.green {
+    background-color: #059669;
+    color: white;
+}
+
+.yellow {
+    background-color: #facc15;
+    color: #222;
+}
+
+.purple {
+    background-color: #7c3aed;
+    color: white;
+}
+
+.gray {
+    background-color: #e5e7eb;
+    color: #222;
+}
+
+.btn:hover {
+    opacity: 0.8;
+    transform: translateY(-2px);
+}
+
+/* Popup */
+.popup {
+    display: none;
+    max-width: 360px;
+    margin: 20px auto;
+    padding: 14px;
+    background-color: #dcfce7;
+    border: 2px solid #16a34a;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.popup:target {
+    display: block;
+}
+
+/* Products */
+.products {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 15px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background-color: white;
+    border: 1px solid #ddd6fe;
+    border-radius: 10px;
+    padding: 18px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(76,29,149,0.10);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 7px 15px rgba(76,29,149,0.20);
+}
+
+.icon {
+    font-size: 44px;
+    background-color: #f3e8ff;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 12px;
+}
+
+.price {
+    font-size: 20px;
+    font-weight: bold;
+    color: #059669;
+    margin: 10px 0;
+}
+
+/* Star Rating */
+.stars {
+    display: inline-flex;
+    flex-direction: row-reverse;
+    justify-content: center;
+    margin: 6px 0 10px;
+}
+
+.stars input {
+    display: none;
+}
+
+.stars label {
+    font-size: 22px;
+    color: #cbd5e1;
+    cursor: pointer;
+}
+
+.stars input:checked ~ label,
+.stars label:hover,
+.stars label:hover ~ label {
+    color: #f59e0b;
+}
+
+/* Footer */
+footer {
+    background-color: #312e81;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 35px;
+    font-size: 13px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Header -->
+<header>
+    <div>
+        <h1>beginner</h1>
+        <small>Made by a B.Tech 1st Year Student</small>
+    </div>
+    <a href="#cart" class="btn yellow">Cart</a>
+</header>
+
+<!-- Welcome Banner -->
+<section class="hero">
+    <h2>Welcome to beginner Store</h2>
+    <p>Your one-stop shop for student essentials!</p>
+    <a href="#products" class="btn purple">Shop Now</a>
+</section>
+
+<!-- Popup Messages -->
+<div id="cart" class="popup">
+    <h3>Added to Cart!</h3>
+    <p>Your item has been selected.</p>
+    <a href="#" class="btn gray">Close</a>
+</div>
+
+<div id="buy" class="popup">
+    <h3>Order Demo</h3>
+    <p>Thanks for clicking Buy Now!</p>
+    <a href="#" class="btn gray">Close</a>
+</div>
+
+<!-- Products -->
+<main id="products" class="products">
+
+    <div class="card">
+        <div class="icon">&#128433;</div>
+        <h3>Wireless Mouse</h3>
+        <p class="price">&#8377;499</p>
+        <div class="stars">
+            <input type="radio" id="m5" name="mouse">
+            <label for="m5">&#9733;</label>
+            <input type="radio" id="m4" name="mouse" checked>
+            <label for="m4">&#9733;</label>
+            <input type="radio" id="m3" name="mouse">
+            <label for="m3">&#9733;</label>
+            <input type="radio" id="m2" name="mouse">
+            <label for="m2">&#9733;</label>
+            <input type="radio" id="m1" name="mouse">
+            <label for="m1">&#9733;</label>
+        </div>
+        <br>
+        <a href="#cart" class="btn blue">Add to Cart</a>
+        <a href="#buy" class="btn green">Buy Now</a>
+    </div>
+
+    <div class="card">
+        <div class="icon">&#128161;</div>
+        <h3>Study Lamp</h3>
+        <p class="price">&#8377;699</p>
+        <br>
+        <a href="#cart" class="btn blue">Add to Cart</a>
+        <a href="#buy" class="btn green">Buy Now</a>
+    </div>
+
+    <div class="card">
+        <div class="icon">&#127890;</div>
+        <h3>College Bag</h3>
+        <p class="price">&#8377;1299</p>
+        <br>
+        <a href="#cart" class="btn blue">Add to Cart</a>
+        <a href="#buy" class="btn green">Buy Now</a>
+    </div>
+
+    <div class="card">
+        <div class="icon">&#128211;</div>
+        <h3>Coding Notebook</h3>
+        <p class="price">&#8377;249</p>
+        <br>
+        <a href="#cart" class="btn blue">Add to Cart</a>
+        <a href="#buy" class="btn green">Buy Now</a>
+    </div>
+
+    <!-- New Product 1 -->
+    <div class="card">
+        <div class="icon">&#127911;</div>
+        <h3>Bluetooth Headphones</h3>
+        <p class="price">&#8377;999</p>
+        <br>
+        <a href="#cart" class="btn blue">Add to Cart</a>
+        <a href="#buy" class="btn green">Buy Now</a>
+    </div>
+
+    <!-- New Product 2 -->
+    <div class="card">
+        <div class="icon">&#128290;</div>
+        <h3>Scientific Calculator</h3>
+        <p class="price">&#8377;399</p>
+        <br>
+        <a href="#cart" class="btn blue">Add to Cart</a>
+        <a href="#buy" class="btn green">Buy Now</a>
+    </div>
+
+</main>
+
+<!-- Footer -->
+<footer>
+    <p><strong>beginner</strong> &copy; 2027 |
+    HTML & CSS Project by a B.Tech 1st Year Student</p>
+</footer>
+
+</body>
+</html>
